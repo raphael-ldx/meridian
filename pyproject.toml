@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meridian"
+version = "0.1.0"
+description = "Analyse locale de comptes rendus d'analyses médicales : PDF, OCR, suivi des biomarqueurs, assistant LLM local."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Raphael Ladoux" }]
+dependencies = [
+    "pymupdf>=1.24",
+    "pandas>=2.0",
+    "streamlit>=1.35",
+    "altair>=5",
+    "requests>=2.31",
+    "reportlab>=4.0",
+]
+
+[project.optional-dependencies]
+ocr = ["pytesseract>=0.3.10", "pillow>=10"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+meridian = "meridian.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+# Les données importées restent sur la machine, jamais dans le dépôt
+data/
+*.db
