@@ -1,5 +1,7 @@
 # Meridian
 
+[![tests](https://github.com/raphael-ldx/meridian/actions/workflows/tests.yml/badge.svg)](https://github.com/raphael-ldx/meridian/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.13-blue) ![100 % local](https://img.shields.io/badge/donn%C3%A9es-100%20%25%20locales-2e7d32)
+
 **Analyse locale de comptes rendus d'analyses médicales.** Meridian lit les PDF de laboratoire (même scannés), en extrait les biomarqueurs, suit leur évolution dans le temps et répond aux questions de la famille grâce à un modèle de langage qui tourne **sur l'ordinateur**.
 
 > Les données médicales ne quittent jamais la machine : pas de cloud, pas de télémétrie. Le seul appel réseau va vers Ollama, sur `localhost`.
